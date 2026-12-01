@@ -1,0 +1,25 @@
+{
+  "id": "com.bdestrempes.crowns-corsets",
+  "version": "1.0.0",
+  "name": "Crowns & Corsets Daily",
+  "description": "Historical romance, royal courts and high society. Catalog only; no streams.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "crowns-corsets",
+      "name": "Crowns & Corsets Daily",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
