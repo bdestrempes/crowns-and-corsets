@@ -1,6 +1,96 @@
 {
   "metas": [
     {
+      "id": "tt4206804",
+      "type": "series",
+      "name": "The Frankenstein Chronicles",
+      "description": "Inspector John Marlott investigates a series of crimes in 19th century London, which may have been committed by a scientist intent on re-animating the dead.",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/gEkUGlWXruIb8q6DvQDbqxcfjgi.jpg"
+    },
+    {
+      "id": "tt4592410",
+      "type": "series",
+      "name": "The Get Down",
+      "description": "In 1977 New York City, the talented and soulful youth of the South Bronx chase dreams and breakneck beats to transform music history.",
+      "releaseInfo": "2016",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/zeEeNDklukfG1Y6jKgfCm0cgI97.jpg"
+    },
+    {
+      "id": "tt14063678",
+      "type": "series",
+      "name": "The Gold",
+      "description": "On 26 November 1983, six armed men break into the Brink's-Mat security depot, stumbling across gold bullion worth £26m.",
+      "releaseInfo": "2023",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/9JY9Gza4HQhXjIPXg9uSy8FeiSM.jpg"
+    },
+    {
+      "id": "tt2937900",
+      "type": "series",
+      "name": "The Knick",
+      "description": "Set in downtown New York in 1900, 'The Knick' is centered on the Knickerbocker Hospital and its staff, notably Dr. John Thackery, the hospital's brilliant chief surgeon who pushes medicine's boundaries, pioneering new procedures despite a severe drug addiction.",
+      "releaseInfo": "2014",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/oeEqDSIVOi6q0GcZj8L9Q6G7fGC.jpg"
+    },
+    {
+      "id": "tt7949606",
+      "type": "series",
+      "name": "The Last Czars",
+      "description": "When social upheaval sweeps Russia in the early 20th century, Czar Nicholas II resists change, sparking a revolution and ending a dynasty.",
+      "releaseInfo": "2019",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/quGmzISvzZeAd3ijCLbVMIfEHni.jpg"
+    },
+    {
+      "id": "tt0758790",
+      "type": "series",
+      "name": "The Tudors",
+      "description": "The Tudors is a history-based drama series following the young, vibrant King Henry VIII, a competitive and lustful monarch who navigates the intrigues of the English court and the human heart with equal vigor and justifiable suspicion.",
+      "releaseInfo": "2007",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7pdeNK1CUqj1yuG9VMDeynnq9xK.jpg"
+    },
+    {
+      "id": "tt16373746",
+      "type": "series",
+      "name": "Walker Independence",
+      "description": "Set in the late 1800s, this origin story follows Abby Walker, an affluent Bostonian whose husband is murdered before her eyes while on their journey out West, as she crosses paths with Hoyt Rawlins, a lovable rogue in search of purpose. Abby and Hoyt's journey takes them to Independence, Texas, a small town with a big future.",
+      "releaseInfo": "2022",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/n0sgBHsLs0dgC1uYXtxvbZ8eywP.jpg"
+    },
+    {
+      "id": "tt4338336",
+      "type": "series",
+      "name": "X Company",
+      "description": "An emotionally-driven character drama, set in the thrilling and dangerous world of WWII espionage and covert operations. It follows the stories of five highly skilled young recruits - Canadian, American and British - torn from their ordinary lives to train as agents in an ultra-secret facility on the shores of Lake Ontario. These agents parachute behind enemy lines, where they're fair game for torture and execution. From elegant hotels to hellholes in the field, it's one risky operation after another, masterminded by the brains of Camp X.",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/1O3REMtCAdrSaPrDxPM3W2fNcEJ.jpg"
+    },
+    {
+      "id": "tt4878612",
+      "type": "series",
+      "name": "Z: The Beginning of Everything",
+      "description": "A biography series based on the life of Zelda Sayre Fitzgerald, the brilliant, beautiful and talented Southern Belle who becomes the original flapper and icon of the wild, flamboyant Jazz Age in the 20s. Z starts before Zelda Fitzgerald meets the unpublished writer F. Scott Fitzgerald and moves through their passionate, turbulent love affair and their marriage-made in heaven, lived out in hell as the celebrity couple of their time.",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dJxnK0conCaxk3HU4YPb3aQs9UZ.jpg"
+    },
+    {
+      "id": "tt15565872",
+      "type": "series",
+      "name": "A Spy Among Friends",
+      "description": "In 1963, Nicholas Elliott, an officer for Britain's Secret Intelligence Service (SIS), is left in turmoil when he learns his close friend and colleague, Kim Philby, has been secretly working as a double agent for the KGB since 1934. Elliot interviews him in Beirut and Philby subsequently defects to the Soviet Union.",
+      "releaseInfo": "2022",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/jWB27W5tuNiRBJbVIbxI68q0buP.jpg"
+    },
+    {
       "id": "tt13729648",
       "type": "series",
       "name": "Candy",
@@ -19,15 +109,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/5pKvfZ3qLuKJd8PQfKcPxN9jTO9.jpg"
     },
     {
-      "id": "tt2177268",
-      "type": "series",
-      "name": "Clarice",
-      "description": "In 1993, six months after the events of The Silence of the Lambs, FBI Agent Clarice Starling returns to the field to pursue serial murderers and sexual predators while navigating the high stakes political world of Washington, D.C.",
-      "releaseInfo": "2021",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/7OFxU0bBO0HDL4klXmM1ahJPbv8.jpg"
-    },
-    {
       "id": "tt12994306",
       "type": "series",
       "name": "Deceit",
@@ -37,6 +118,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/peIkWRJNnufq5n8al7Ngzmk9ujZ.jpg"
     },
     {
+      "id": "tt32252772",
+      "type": "series",
+      "name": "Dexter: Original Sin",
+      "description": "In 1991 Miami, Dexter Morgan transitions from student to avenging serial killer. When his bloodthirsty urges can't be ignored any longer, Dexter must learn to channel his inner darkness. With the guidance of his father, Harry, he adopts a Code designed to help him find and kill people who deserve to be eliminated from society without getting on law enforcements' radar. This is a particular challenge for young Dexter as he begins a forensics internship at the Miami Metro Police Department.",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/jmbtI8hhNkw5Hpksr34x3gCCmjS.jpg"
+    },
+    {
       "id": "tt3577058",
       "type": "series",
       "name": "Gallipoli",
@@ -44,33 +134,6 @@
       "releaseInfo": "2015",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/oreAFlmrnEsxNwZvLxBAeyYUyY9.jpg"
-    },
-    {
-      "id": "tt11834592",
-      "type": "series",
-      "name": "Gaslit",
-      "description": "A modern take on the 1970s political Watergate scandal centering on untold stories and forgotten characters of the time.",
-      "releaseInfo": "2022",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/6B1EgOGOR5VPR1UK4ERlot1H5yM.jpg"
-    },
-    {
-      "id": "tt8080122",
-      "type": "series",
-      "name": "Godfather of Harlem",
-      "description": "Loosely based on infamous crime boss Bumpy Johnson, who in the early 1960s returned from ten years in prison to find the neighborhood he once ruled in shambles. With the streets controlled by the Italian mob, Bumpy attempts to regain his piece of Harlem.",
-      "releaseInfo": "2019",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/avhyzJycLNi3nXov2lREhDkP3ik.jpg"
-    },
-    {
-      "id": "tt4687892",
-      "type": "series",
-      "name": "Good Girls Revolt",
-      "description": "A look at the personal and professional lives of employees at an American news magazine in the late 1960s.",
-      "releaseInfo": "2015",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/nNsEg2qlCZcmonqAdhxJEq9DSka.jpg"
     },
     {
       "id": "tt1699748",
@@ -91,76 +154,49 @@
       "poster": "https://image.tmdb.org/t/p/w500/aZxe642qnGUvHCNHvr10vrWjx3b.jpg"
     },
     {
-      "id": "tt14022668",
+      "id": "tt5774002",
       "type": "series",
-      "name": "Lady in the Lake",
-      "description": "When the disappearance of a young girl grips the city of Baltimore on Thanksgiving 1966, the lives of two women, Maddie Schwartz and Cleo Sherwood, converge on a fatal collision course.",
-      "releaseInfo": "2024",
+      "name": "Jupiter's Legacy",
+      "description": "As the world's first generation of superheroes (who received their powers in the 1930s) become the revered elder guard in the present, their superpowered children struggle to live up to the legendary feats of their parents.",
+      "releaseInfo": "2021",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ydA20m966HriSYiSfgnXxhQx995.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/9yxep7oJdkj3Pla9TD9gKflRApY.jpg"
     },
     {
-      "id": "tt32536952",
+      "id": "tt0804503",
       "type": "series",
-      "name": "Like a Dragon: Yakuza",
-      "description": "Set in the fictional town of Kamurocho, the story unfolds across two intersecting timelines—1995 and 2005. In 1995, four friends eager to escape their restrictive lives in an orphanage dive into the yakuza-controlled underworld of 1995 Kamurocho. Meanwhile, in 2005, their friendship is deteriorated, as tensions between the Tojo Clan and the Omi Alliance are at a boiling point.",
-      "releaseInfo": "2024",
+      "name": "Mad Men",
+      "description": "Set in 1960-1970 New York, this sexy, stylized and provocative drama follows the lives of the ruthlessly competitive men and women of Madison Avenue advertising.",
+      "releaseInfo": "2007",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/4uFt0lyo2UrMkTKCXH2VgxWz2jE.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/5jOedTeytYzlJZwU66MFjmLHhHX.jpg"
     },
     {
-      "id": "tt1832045",
+      "id": "tt2077823",
       "type": "series",
-      "name": "Magic City",
-      "description": "Set in 1959 Miami, Florida shortly after the Cuban Revolution, Magic City tells the story of Ike Evans, the owner of Miami's most glamorous hotel, the Miramar Playa. Evans is forced to make an ill-fated deal with Miami mob boss Ben Diamond to ensure the success of his glitzy establishment.",
-      "releaseInfo": "2012",
+      "name": "Perry Mason",
+      "description": "Set in 1932 Los Angeles, the series focuses on the origin story of famed defense lawyer Perry Mason. Living check-to-check as a low-rent private investigator, Mason is haunted by his wartime experiences in France and suffering the effects of a broken marriage. L.A. is booming while the rest of the country recovers from the Great Depression — but a kidnapping gone very wrong leads to Mason exposing a fractured city as he uncovers the truth of the crime.",
+      "releaseInfo": "2020",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/g06xRDpwPmhFuhqx0srjM8oqwn3.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/5QcaEyfSbJEmiaxf7ch8nBl0GO4.jpg"
     },
     {
-      "id": "tt30796986",
+      "id": "tt6712390",
       "type": "series",
-      "name": "NCIS: Origins",
-      "description": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp Pendleton office, where he forges his place on a gritty, ragtag team led by NCIS legend Mike Franks.",
-      "releaseInfo": "2024",
+      "name": "Requiem",
+      "description": "In 1994, a toddler disappeared from a small Welsh village, never to be seen again. 23 years later, in London, the mother of rising cello star Matilda Gray commits suicide, without apparent reason. Among her possessions, Matilda discovers tantalising evidence, linking her mother to the Welsh girl's disappearance all those years ago.",
+      "releaseInfo": "2018",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/ahEpW6eJIc5CT3GECpXDG477aC4.jpg"
     },
     {
-      "id": "tt14786934",
+      "id": "tt8879894",
       "type": "series",
-      "name": "Scarpetta",
-      "description": "Renowned forensic pathologist Dr. Kay Scarpetta returns to her position as Virginia's Chief Medical Examiner, where she investigates a haunting murder with eerie reminders from her first big case decades ago. In 1998, Scarpetta works alongside Detective Pete Marino and FBI Agent Benton Wesley as they investigate a series of brutal stranglings. Based on the best-selling novels by Patricia Cornwell.",
-      "releaseInfo": "2026",
+      "name": "Shadowplay",
+      "description": "In 1946 Berlin, an American cop searches for his missing brother while helping a novice German policewoman fight the violent crimes engulfing the city.",
+      "releaseInfo": "2020",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/zvkcHCJUPqv7R9ukaiDNkm75jy.jpg"
-    },
-    {
-      "id": "tt27390563",
-      "type": "series",
-      "name": "Shardlake",
-      "description": "The year is 1536. Lawyer Matthew Shardlake finds his life turned upside down when Thomas Cromwell sends him to investigate a suspicious death at the remote monastery of Scarnsea. Deception, deceit, and corruption are rife as it soon becomes clear that the murder is not the first. Shardlake is drawn into a web of lies that threatens not only his integrity but his life.",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/2sGolleKPiX4gCAuFWR2Yp7KZ1L.jpg"
-    },
-    {
-      "id": "tt2788316",
-      "type": "series",
-      "name": "Shōgun",
-      "description": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him, when a mysterious European ship is found marooned in a nearby fishing village.",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg"
-    },
-    {
-      "id": "tt30460310",
-      "type": "series",
-      "name": "Spider-Noir",
-      "description": "Ben Reilly, an aging and down on his luck private investigator in 1930s New York, is forced to grapple with his past life as the city's one and only superhero.",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/oD8WSVqz84ZRfelkr7JPeJwR9Iv.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/vKWqlJ61exCULoGanpKLtevURwN.jpg"
     },
     {
       "id": "tt6486762",
@@ -172,6 +208,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/2urdwqEL9FRkGMKAkhfvWTALG00.jpg"
     },
     {
+      "id": "tt14417718",
+      "type": "series",
+      "name": "The Crowded Room",
+      "description": "In 1979 Manhattan, a young man is arrested for a shocking crime — and an unlikely investigator must solve the mystery behind it.",
+      "releaseInfo": "2023",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vRmopCFp0j1eJGbILLsYsYzxmL8.jpg"
+    },
+    {
       "id": "tt11771270",
       "type": "series",
       "name": "The English",
@@ -179,15 +224,6 @@
       "releaseInfo": "2022",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/aAFAwxj0VzBRyX5biAHUJM73qYG.jpg"
-    },
-    {
-      "id": "tt1778108",
-      "type": "series",
-      "name": "The Hour",
-      "description": "A behind-the-scenes drama and espionage thriller in Cold War-era England that centers on a journalist, a producer, and an anchorman for an investigative news programme.",
-      "releaseInfo": "2011",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/72JWVRK6VvqNx1gYumVxhtoXc03.jpg"
     },
     {
       "id": "tt13111040",
@@ -217,6 +253,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/zU0htwkhNvBQdVSIKB9s6hgVeFK.jpg"
     },
     {
+      "id": "tt3597912",
+      "type": "series",
+      "name": "The Royals",
+      "description": "Drama about a fictional British Royal family set in modern day London, who inhabit a world of opulence and regal tradition that caters to any and every desire, but one that also comes with a price tag of duty, destiny and intense public scrutiny.",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/29sZWu2ZRyW2yns3MV4W7xUE2dm.jpg"
+    },
+    {
       "id": "tt7985576",
       "type": "series",
       "name": "The Serpent",
@@ -226,13 +271,22 @@
       "poster": "https://image.tmdb.org/t/p/w500/mZve7vS8S7nyYMIJ5rJrjzOGwAZ.jpg"
     },
     {
-      "id": "tt10394778",
+      "id": "tt1685471",
       "type": "series",
-      "name": "Vagrant Queen",
-      "description": "Elida, an orphaned queen who refuses to accept her true title, prefers to scavenge and get into scrapes throughout the galaxy as the Republic government seeks to snuff out her royal bloodline. Elida's existence is turned upside down when her friend from way back, Isaac, claims that Elida's mother, Xevelyn, is still alive.",
-      "releaseInfo": "2020",
+      "name": "This Is England '86",
+      "description": "It's 1986 - the year Maradona ends England's World Cup dreams in Mexico; the year Top Gun is the highest grossing film; the year over 3.4 million Brits are unemployed and the year Shaun is leaving school.",
+      "releaseInfo": "2010",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/s83DmhvDxeVPu4x4ZpLQ3KmGe0K.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/hUwvcDAZG0nbVQokqZh1oQt8Cpm.jpg"
+    },
+    {
+      "id": "tt5664952",
+      "type": "series",
+      "name": "Trust",
+      "description": "The trials and triumphs of one of the wealthiest and unhappiest families of the United States, the Gettys. Originally planned to be told over multiple seasons and spanning the twentieth century, the series begins in 1973 with the kidnapping of John Paul Getty III, an heir to the Getty oil fortune, by the Italian mafia in Rome.",
+      "releaseInfo": "2018",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5refQIjaOyBPuQqmrBp0C9TXPS6.jpg"
     },
     {
       "id": "tt3186130",
@@ -251,6 +305,15 @@
       "releaseInfo": "2022",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/aZraQSnS9Dbvipv4WLJQ5xrhG3g.jpg"
+    },
+    {
+      "id": "tt10394778",
+      "type": "series",
+      "name": "Vagrant Queen",
+      "description": "Elida, an orphaned queen who refuses to accept her true title, prefers to scavenge and get into scrapes throughout the galaxy as the Republic government seeks to snuff out her royal bloodline. Elida's existence is turned upside down when her friend from way back, Isaac, claims that Elida's mother, Xevelyn, is still alive.",
+      "releaseInfo": "2020",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/s83DmhvDxeVPu4x4ZpLQ3KmGe0K.jpg"
     }
   ]
 }
