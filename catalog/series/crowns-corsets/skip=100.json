@@ -1,6 +1,33 @@
 {
   "metas": [
     {
+      "id": "tt6938856",
+      "type": "series",
+      "name": "A Very English Scandal",
+      "description": "It's the late 1960s, homosexuality has only just been legalised and Jeremy Thorpe, the leader of the Liberal party, has a secret he's desperate to hide.",
+      "releaseInfo": "2018",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/xQU99bLRjTegRSGScLDVqpcx5QV.jpg"
+    },
+    {
+      "id": "tt3768572",
+      "type": "series",
+      "name": "Aquarius",
+      "description": "In the late 1960s, a Los Angeles police sergeant with a complicated personal life starts tracking a small-time criminal and budding cult leader seeking out vulnerable women to join his “cause.” The name of that man is Charles Manson.",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dTihIjUI2ScBXVgcZiyTAq1PBBA.jpg"
+    },
+    {
+      "id": "tt13729648",
+      "type": "series",
+      "name": "Candy",
+      "description": "Candy Montgomery is a 1980s housewife and mother who did everything right — but when the pressure of conformity builds within her, her actions scream for just a bit of freedom. Until someone tells her to shush. With deadly results.",
+      "releaseInfo": "2022",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/8vlxmTkiF2rzpvrWoN4mOoeVg1z.jpg"
+    },
+    {
       "id": "tt12994306",
       "type": "series",
       "name": "Deceit",
@@ -8,15 +35,6 @@
       "releaseInfo": "2021",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/peIkWRJNnufq5n8al7Ngzmk9ujZ.jpg"
-    },
-    {
-      "id": "tt18351584",
-      "type": "series",
-      "name": "Franklin",
-      "description": "In December 1776, Benjamin Franklin is world-famous for his electrical experiments. But his passion and power are put to the test when he embarks on a secret mission to France—with the fate of American independence hanging in the balance.",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/a9YV5QCdg95Zp02rKzkVxLxDtUC.jpg"
     },
     {
       "id": "tt3577058",
@@ -28,13 +46,22 @@
       "poster": "https://image.tmdb.org/t/p/w500/oreAFlmrnEsxNwZvLxBAeyYUyY9.jpg"
     },
     {
-      "id": "tt8080122",
+      "id": "tt11834592",
       "type": "series",
-      "name": "Godfather of Harlem",
-      "description": "Loosely based on infamous crime boss Bumpy Johnson, who in the early 1960s returned from ten years in prison to find the neighborhood he once ruled in shambles. With the streets controlled by the Italian mob, Bumpy attempts to regain his piece of Harlem.",
-      "releaseInfo": "2019",
+      "name": "Gaslit",
+      "description": "A modern take on the 1970s political Watergate scandal centering on untold stories and forgotten characters of the time.",
+      "releaseInfo": "2022",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/avhyzJycLNi3nXov2lREhDkP3ik.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/6B1EgOGOR5VPR1UK4ERlot1H5yM.jpg"
+    },
+    {
+      "id": "tt4687892",
+      "type": "series",
+      "name": "Good Girls Revolt",
+      "description": "A look at the personal and professional lives of employees at an American news magazine in the late 1960s.",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/nNsEg2qlCZcmonqAdhxJEq9DSka.jpg"
     },
     {
       "id": "tt6128262",
@@ -44,24 +71,6 @@
       "releaseInfo": "2017",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/3eHeKVmm08g8LDoXobBioyti7id.jpg"
-    },
-    {
-      "id": "tt27458866",
-      "type": "series",
-      "name": "High Country",
-      "description": "When detective Andrea 'Andie' Whitford is transferred to the Victorian High Country, she is thrust into a baffling mystery of five missing persons who have vanished into the wilderness. Through an edge-of-the-seat, high-stakes investigation, Andie uncovers a complex web involving murder, deceit and revenge.",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/E4LT4GOrFWgU3wAptvpqsQU2sH.jpg"
-    },
-    {
-      "id": "tt7456722",
-      "type": "series",
-      "name": "Hunters",
-      "description": "A diverse band of Nazi Hunters living in 1977 New York City discover that hundreds of high ranking Nazi officials are living among us and conspiring to create a Fourth Reich in the U.S. The eclectic team of Hunters set out on a bloody quest to bring the Nazis to justice and thwart their new genocidal plans.",
-      "releaseInfo": "2020",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/mjsz10d1abJXZwT9b8CTgniRJh9.jpg"
     },
     {
       "id": "tt4224588",
@@ -82,22 +91,31 @@
       "poster": "https://image.tmdb.org/t/p/w500/9yxep7oJdkj3Pla9TD9gKflRApY.jpg"
     },
     {
-      "id": "tt14022668",
+      "id": "tt0804503",
       "type": "series",
-      "name": "Lady in the Lake",
-      "description": "When the disappearance of a young girl grips the city of Baltimore on Thanksgiving 1966, the lives of two women, Maddie Schwartz and Cleo Sherwood, converge on a fatal collision course.",
-      "releaseInfo": "2024",
+      "name": "Mad Men",
+      "description": "Set in 1960-1970 New York, this sexy, stylized and provocative drama follows the lives of the ruthlessly competitive men and women of Madison Avenue advertising.",
+      "releaseInfo": "2007",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ydA20m966HriSYiSfgnXxhQx995.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/5jOedTeytYzlJZwU66MFjmLHhHX.jpg"
     },
     {
-      "id": "tt10623646",
+      "id": "tt1832045",
       "type": "series",
-      "name": "Paper Girls",
-      "description": "It's the day after Halloween in 1988 when four young friends accidentally stumble into an intergalactic battle and find themselves inexplicably transported to the year 2019. When they come face-to-face with their adult selves, each girl discovers her own strengths as together they try to find a way back to the past while saving the world of the future.",
-      "releaseInfo": "2022",
+      "name": "Magic City",
+      "description": "Set in 1959 Miami, Florida shortly after the Cuban Revolution, Magic City tells the story of Ike Evans, the owner of Miami's most glamorous hotel, the Miramar Playa. Evans is forced to make an ill-fated deal with Miami mob boss Ben Diamond to ensure the success of his glitzy establishment.",
+      "releaseInfo": "2012",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/6eaySyOW29li0CgXHqy7pgb0IUT.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/g06xRDpwPmhFuhqx0srjM8oqwn3.jpg"
+    },
+    {
+      "id": "tt30796986",
+      "type": "series",
+      "name": "NCIS: Origins",
+      "description": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp Pendleton office, where he forges his place on a gritty, ragtag team led by NCIS legend Mike Franks.",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg"
     },
     {
       "id": "tt2077823",
@@ -145,13 +163,13 @@
       "poster": "https://image.tmdb.org/t/p/w500/6FZCmmAdszkEFLAoibEuJPDhW40.jpg"
     },
     {
-      "id": "tt27390563",
+      "id": "tt2788316",
       "type": "series",
-      "name": "Shardlake",
-      "description": "The year is 1536. Lawyer Matthew Shardlake finds his life turned upside down when Thomas Cromwell sends him to investigate a suspicious death at the remote monastery of Scarnsea. Deception, deceit, and corruption are rife as it soon becomes clear that the murder is not the first. Shardlake is drawn into a web of lies that threatens not only his integrity but his life.",
+      "name": "Shōgun",
+      "description": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him, when a mysterious European ship is found marooned in a nearby fishing village.",
       "releaseInfo": "2024",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/2sGolleKPiX4gCAuFWR2Yp7KZ1L.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg"
     },
     {
       "id": "tt30460310",
@@ -161,15 +179,6 @@
       "releaseInfo": "2026",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/oD8WSVqz84ZRfelkr7JPeJwR9Iv.jpg"
-    },
-    {
-      "id": "tt16280546",
-      "type": "series",
-      "name": "The Abandons",
-      "description": "In 1850s Washington, two families led by powerful matriarchs — one wealthy, one poor but deeply loyal — battle for supremacy on the lawless frontier.",
-      "releaseInfo": "2025",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/rQRzdfc0IlyiwM5HdzHdSYag9FG.jpg"
     },
     {
       "id": "tt6486762",
@@ -190,6 +199,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/vRmopCFp0j1eJGbILLsYsYzxmL8.jpg"
     },
     {
+      "id": "tt4206804",
+      "type": "series",
+      "name": "The Frankenstein Chronicles",
+      "description": "Inspector John Marlott investigates a series of crimes in 19th century London, which may have been committed by a scientist intent on re-animating the dead.",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/gEkUGlWXruIb8q6DvQDbqxcfjgi.jpg"
+    },
+    {
       "id": "tt4592410",
       "type": "series",
       "name": "The Get Down",
@@ -208,6 +226,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/oeEqDSIVOi6q0GcZj8L9Q6G7fGC.jpg"
     },
     {
+      "id": "tt7949606",
+      "type": "series",
+      "name": "The Last Czars",
+      "description": "When social upheaval sweeps Russia in the early 20th century, Czar Nicholas II resists change, sparking a revolution and ending a dynasty.",
+      "releaseInfo": "2019",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/quGmzISvzZeAd3ijCLbVMIfEHni.jpg"
+    },
+    {
       "id": "tt13111040",
       "type": "series",
       "name": "The Offer",
@@ -217,6 +244,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/9fdYX5uc3HZEuYotms3XJ72AbCr.jpg"
     },
     {
+      "id": "tt23734948",
+      "type": "series",
+      "name": "The Pendragon Cycle: Rise of the Merlin",
+      "description": "Merlin, the immortal son of the bard Taliesin and Atlantean Princess Charis, is followed through his tragic upbringing, descent into madness, and shocking disappearance, leading to the legend that surrounds him. Set before King Arthur's birth, Merlin, assumed dead or a myth, reemerges in sub-Roman Britain to unite the fractured kingdoms under threat from Saxon invaders.",
+      "releaseInfo": "2026",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wXfTsO7pqAqo94f0AHaas9rjBNh.jpg"
+    },
+    {
       "id": "tt10048342",
       "type": "series",
       "name": "The Queen's Gambit",
@@ -224,15 +260,6 @@
       "releaseInfo": "2020",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/zU0htwkhNvBQdVSIKB9s6hgVeFK.jpg"
-    },
-    {
-      "id": "tt3597912",
-      "type": "series",
-      "name": "The Royals",
-      "description": "Drama about a fictional British Royal family set in modern day London, who inhabit a world of opulence and regal tradition that caters to any and every desire, but one that also comes with a price tag of duty, destiny and intense public scrutiny.",
-      "releaseInfo": "2015",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/29sZWu2ZRyW2yns3MV4W7xUE2dm.jpg"
     },
     {
       "id": "tt7985576",
@@ -289,13 +316,13 @@
       "poster": "https://image.tmdb.org/t/p/w500/myEcHo82olJ5HM5IC9hTCehSpIV.jpg"
     },
     {
-      "id": "tt9113406",
+      "id": "tt21158320",
       "type": "series",
-      "name": "Wu-Tang: An American Saga",
-      "description": "In the early 1990s in New York, during the height of the crack cocaine epidemic, a visionary musician named Bobby Diggs aka The RZA begins to form a super group of a dozen young, black men, who will eventually rise to become one of the unlikeliest success stories in American music history.",
-      "releaseInfo": "2019",
+      "name": "Faraway Downs",
+      "description": "The story of an English aristocrat, Lady Sarah Ashley, who inherits a large cattle ranch in Australia after her husband dies. When Australian cattle barons plot to take her land, she joins forces with a cattle drover to protect her ranch.",
+      "releaseInfo": "2023",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/kbZFfquhFg2EOUnKbZedWCs1kWO.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/pk26xg01tf6UiVUO04Az428Ihip.jpg"
     },
     {
       "id": "tt8740976",
@@ -323,15 +350,6 @@
       "releaseInfo": "2022",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/aAFAwxj0VzBRyX5biAHUJM73qYG.jpg"
-    },
-    {
-      "id": "tt23734948",
-      "type": "series",
-      "name": "The Pendragon Cycle: Rise of the Merlin",
-      "description": "Merlin, the immortal son of the bard Taliesin and Atlantean Princess Charis, is followed through his tragic upbringing, descent into madness, and shocking disappearance, leading to the legend that surrounds him. Set before King Arthur's birth, Merlin, assumed dead or a myth, reemerges in sub-Roman Britain to unite the fractured kingdoms under threat from Saxon invaders.",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/wXfTsO7pqAqo94f0AHaas9rjBNh.jpg"
     },
     {
       "id": "tt10394778",
