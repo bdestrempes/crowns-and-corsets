@@ -1,22 +1,13 @@
 {
   "metas": [
     {
-      "id": "tt6486762",
+      "id": "tt14063678",
       "type": "series",
-      "name": "The Continental: From the World of John Wick",
-      "description": "The origin behind the iconic hotel-for-assassins through the eyes and actions of a young Winston Scott, as he's dragged into the Hell-scape of 1970's New York City to face a past he thought he'd left behind. Winston charts a deadly course through the hotel's mysterious underworld in a harrowing attempt to seize the hotel where he will eventually take his future throne.",
+      "name": "The Gold",
+      "description": "On 26 November 1983, six armed men break into the Brink's-Mat security depot, stumbling across gold bullion worth £26m.",
       "releaseInfo": "2023",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/2urdwqEL9FRkGMKAkhfvWTALG00.jpg"
-    },
-    {
-      "id": "tt14417718",
-      "type": "series",
-      "name": "The Crowded Room",
-      "description": "In 1979 Manhattan, a young man is arrested for a shocking crime — and an unlikely investigator must solve the mystery behind it.",
-      "releaseInfo": "2023",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/vRmopCFp0j1eJGbILLsYsYzxmL8.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/9JY9Gza4HQhXjIPXg9uSy8FeiSM.jpg"
     },
     {
       "id": "tt2937900",
@@ -28,6 +19,33 @@
       "poster": "https://image.tmdb.org/t/p/w500/oeEqDSIVOi6q0GcZj8L9Q6G7fGC.jpg"
     },
     {
+      "id": "tt11649104",
+      "type": "series",
+      "name": "The Pembrokeshire Murders",
+      "description": "Detective superintendent reopens two unsolved murder cases from the 1980s. Forensic methods link the crimes to a string of burglaries. Steve's team has to find more evidence before the perpetrator is released from prison.",
+      "releaseInfo": "2021",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/biaVLydNo4NQx90j7IAFlOiePub.jpg"
+    },
+    {
+      "id": "tt3597912",
+      "type": "series",
+      "name": "The Royals",
+      "description": "Drama about a fictional British Royal family set in modern day London, who inhabit a world of opulence and regal tradition that caters to any and every desire, but one that also comes with a price tag of duty, destiny and intense public scrutiny.",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/29sZWu2ZRyW2yns3MV4W7xUE2dm.jpg"
+    },
+    {
+      "id": "tt0758790",
+      "type": "series",
+      "name": "The Tudors",
+      "description": "The Tudors is a history-based drama series following the young, vibrant King Henry VIII, a competitive and lustful monarch who navigates the intrigues of the English court and the human heart with equal vigor and justifiable suspicion.",
+      "releaseInfo": "2007",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7pdeNK1CUqj1yuG9VMDeynnq9xK.jpg"
+    },
+    {
       "id": "tt1405406",
       "type": "series",
       "name": "The Vampire Diaries",
@@ -37,40 +55,31 @@
       "poster": "https://image.tmdb.org/t/p/w500/aBkVgChtyyJaHyZh1gfd8DbzQon.jpg"
     },
     {
-      "id": "tt16373746",
+      "id": "tt7371896",
       "type": "series",
-      "name": "Walker Independence",
-      "description": "Set in the late 1800s, this origin story follows Abby Walker, an affluent Bostonian whose husband is murdered before her eyes while on their journey out West, as she crosses paths with Hoyt Rawlins, a lovable rogue in search of purpose. Abby and Hoyt's journey takes them to Independence, Texas, a small town with a big future.",
-      "releaseInfo": "2022",
+      "name": "Traitors",
+      "description": "1945 London. Feef is seduced by a rogue American spy into spying on her own country. Her task? To uncover a Russian agent in the heart of the British Government.",
+      "releaseInfo": "2019",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/n0sgBHsLs0dgC1uYXtxvbZ8eywP.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/3OI66SF1M0bsnP6kWh8uqJORpcT.jpg"
     },
     {
-      "id": "tt4878612",
+      "id": "tt6938856",
       "type": "series",
-      "name": "Z: The Beginning of Everything",
-      "description": "A biography series based on the life of Zelda Sayre Fitzgerald, the brilliant, beautiful and talented Southern Belle who becomes the original flapper and icon of the wild, flamboyant Jazz Age in the 20s. Z starts before Zelda Fitzgerald meets the unpublished writer F. Scott Fitzgerald and moves through their passionate, turbulent love affair and their marriage-made in heaven, lived out in hell as the celebrity couple of their time.",
-      "releaseInfo": "2015",
+      "name": "A Very English Scandal",
+      "description": "It's the late 1960s, homosexuality has only just been legalised and Jeremy Thorpe, the leader of the Liberal party, has a secret he's desperate to hide.",
+      "releaseInfo": "2018",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dJxnK0conCaxk3HU4YPb3aQs9UZ.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/xQU99bLRjTegRSGScLDVqpcx5QV.jpg"
     },
     {
-      "id": "tt2306299",
+      "id": "tt0318997",
       "type": "series",
-      "name": "Vikings",
-      "description": "The adventures of Ragnar Lothbrok, the greatest hero of his age. The series tells the sagas of Ragnar's band of Viking brothers and his family, as he rises to become King of the Viking tribes. As well as being a fearless warrior, Ragnar embodies the Norse traditions of devotion to the gods. Legend has it that he was a direct descendant of Odin, the god of war and warriors.",
-      "releaseInfo": "2013",
+      "name": "Angels in America",
+      "description": "God has abandoned Heaven. It's 1985: the Reagans are in the White House and Death swings the scythe of AIDS. In Manhattan, Prior Walter tells Louis, his lover of four years, he's ill; Louis leaves but as disease and loneliness ravage Prior, guilt invades Louis. Joe Pitt, a Mormon Republican attorney, is pushed by right-wing fixer Roy Cohn toward a job at the Justice Department. Pitt and Cohn are closeted: Pitt, out of shame and religious turmoil; Cohn, to preserve his power and access. Pitt's wife Harper is strung out on Valium, aching to escape a sexless marriage. An angel invites Prior to be a prophet in death.",
+      "releaseInfo": "2003",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/bQLrHIRNEkE3PdIWQrZHynQZazu.jpg"
-    },
-    {
-      "id": "tt15565872",
-      "type": "series",
-      "name": "A Spy Among Friends",
-      "description": "In 1963, Nicholas Elliott, an officer for Britain's Secret Intelligence Service (SIS), is left in turmoil when he learns his close friend and colleague, Kim Philby, has been secretly working as a double agent for the KGB since 1934. Elliot interviews him in Beirut and Philby subsequently defects to the Soviet Union.",
-      "releaseInfo": "2022",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/jWB27W5tuNiRBJbVIbxI68q0buP.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/rrV0kCmzcP8oB00gemSZDns90rb.jpg"
     },
     {
       "id": "tt3768572",
@@ -91,15 +100,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/5gUlUufL3fom30qxKawwlWuD7kC.jpg"
     },
     {
-      "id": "tt10399902",
-      "type": "series",
-      "name": "Boy Swallows Universe",
-      "description": "A young boy growing up in the suburbs of 1980s Brisbane faces the harsh realities of life — and the looming dangers that threaten his family.",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/nb0ek7qonE0YkyaB4dsAw5J9NoH.jpg"
-    },
-    {
       "id": "tt13729648",
       "type": "series",
       "name": "Candy",
@@ -118,6 +118,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/5pKvfZ3qLuKJd8PQfKcPxN9jTO9.jpg"
     },
     {
+      "id": "tt2177268",
+      "type": "series",
+      "name": "Clarice",
+      "description": "In 1993, six months after the events of The Silence of the Lambs, FBI Agent Clarice Starling returns to the field to pursue serial murderers and sexual predators while navigating the high stakes political world of Washington, D.C.",
+      "releaseInfo": "2021",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7OFxU0bBO0HDL4klXmM1ahJPbv8.jpg"
+    },
+    {
       "id": "tt12994306",
       "type": "series",
       "name": "Deceit",
@@ -125,6 +134,15 @@
       "releaseInfo": "2021",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/peIkWRJNnufq5n8al7Ngzmk9ujZ.jpg"
+    },
+    {
+      "id": "tt12160826",
+      "type": "series",
+      "name": "Duster",
+      "description": "In 1972, the first Black female FBI agent heads to the Southwest and recruits a gutsy getaway driver in a bold effort to take down a growing crime syndicate.",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/wYBsKEFU0qHdhSI9QtQjL8HELMn.jpg"
     },
     {
       "id": "tt16283824",
@@ -136,6 +154,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/9OV6McrRh1BAnrak3yVP9xYuUId.jpg"
     },
     {
+      "id": "tt18351584",
+      "type": "series",
+      "name": "Franklin",
+      "description": "In December 1776, Benjamin Franklin is world-famous for his electrical experiments. But his passion and power are put to the test when he embarks on a secret mission to France—with the fate of American independence hanging in the balance.",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/a9YV5QCdg95Zp02rKzkVxLxDtUC.jpg"
+    },
+    {
       "id": "tt3577058",
       "type": "series",
       "name": "Gallipoli",
@@ -143,24 +170,6 @@
       "releaseInfo": "2015",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/oreAFlmrnEsxNwZvLxBAeyYUyY9.jpg"
-    },
-    {
-      "id": "tt8080122",
-      "type": "series",
-      "name": "Godfather of Harlem",
-      "description": "Loosely based on infamous crime boss Bumpy Johnson, who in the early 1960s returned from ten years in prison to find the neighborhood he once ruled in shambles. With the streets controlled by the Italian mob, Bumpy attempts to regain his piece of Harlem.",
-      "releaseInfo": "2019",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/avhyzJycLNi3nXov2lREhDkP3ik.jpg"
-    },
-    {
-      "id": "tt4687892",
-      "type": "series",
-      "name": "Good Girls Revolt",
-      "description": "A look at the personal and professional lives of employees at an American news magazine in the late 1960s.",
-      "releaseInfo": "2015",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/nNsEg2qlCZcmonqAdhxJEq9DSka.jpg"
     },
     {
       "id": "tt2543312",
@@ -226,13 +235,40 @@
       "poster": "https://image.tmdb.org/t/p/w500/9yxep7oJdkj3Pla9TD9gKflRApY.jpg"
     },
     {
-      "id": "tt14022668",
+      "id": "tt32536952",
       "type": "series",
-      "name": "Lady in the Lake",
-      "description": "When the disappearance of a young girl grips the city of Baltimore on Thanksgiving 1966, the lives of two women, Maddie Schwartz and Cleo Sherwood, converge on a fatal collision course.",
+      "name": "Like a Dragon: Yakuza",
+      "description": "Set in the fictional town of Kamurocho, the story unfolds across two intersecting timelines—1995 and 2005. In 1995, four friends eager to escape their restrictive lives in an orphanage dive into the yakuza-controlled underworld of 1995 Kamurocho. Meanwhile, in 2005, their friendship is deteriorated, as tensions between the Tojo Clan and the Omi Alliance are at a boiling point.",
       "releaseInfo": "2024",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ydA20m966HriSYiSfgnXxhQx995.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/4uFt0lyo2UrMkTKCXH2VgxWz2jE.jpg"
+    },
+    {
+      "id": "tt6905686",
+      "type": "series",
+      "name": "Lovecraft Country",
+      "description": "The anthology horror series follows 25-year-old Atticus Freeman, who joins up with his friend Letitia and his Uncle George to embark on a road trip across 1950s Jim Crow America to find his missing father. They must survive and overcome both the racist terrors of white America and the malevolent spirits that could be ripped from a Lovecraft paperback.",
+      "releaseInfo": "2020",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/fz7bdjxPColvEWCGr5Kiclzc86d.jpg"
+    },
+    {
+      "id": "tt0804503",
+      "type": "series",
+      "name": "Mad Men",
+      "description": "Set in 1960-1970 New York, this sexy, stylized and provocative drama follows the lives of the ruthlessly competitive men and women of Madison Avenue advertising.",
+      "releaseInfo": "2007",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5jOedTeytYzlJZwU66MFjmLHhHX.jpg"
+    },
+    {
+      "id": "tt2176609",
+      "type": "series",
+      "name": "Mob City",
+      "description": "Based on the real-life accounts of the cops and gangsters of 1940's Los Angeles, this is the seductive story of the violent crime underbelly of America's most glamorous city and those who wanted to control it.",
+      "releaseInfo": "2013",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/e8JV85MCJQTHnbX6a7W0h2hepAK.jpg"
     },
     {
       "id": "tt30796986",
@@ -244,22 +280,13 @@
       "poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg"
     },
     {
-      "id": "tt2077823",
+      "id": "tt10361016",
       "type": "series",
-      "name": "Perry Mason",
-      "description": "Set in 1932 Los Angeles, the series focuses on the origin story of famed defense lawyer Perry Mason. Living check-to-check as a low-rent private investigator, Mason is haunted by his wartime experiences in France and suffering the effects of a broken marriage. L.A. is booming while the rest of the country recovers from the Great Depression — but a kidnapping gone very wrong leads to Mason exposing a fractured city as he uncovers the truth of the crime.",
+      "name": "Penny Dreadful: City of Angels",
+      "description": "Rooted in the conflict between characters connected to the deity Santa Muerte and others allied with the Devil, this saga explores an exciting mix of the supernatural and the combustible reality of 1938 Los Angeles, a time and place deeply infused with Mexican-American folklore and social tension.",
       "releaseInfo": "2020",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/5QcaEyfSbJEmiaxf7ch8nBl0GO4.jpg"
-    },
-    {
-      "id": "tt11016042",
-      "type": "series",
-      "name": "RIPLEY",
-      "description": "A grifter in 1960s New York is hired to convince a wealthy man's son to return home from Italy and begins a life of deceit, fraud and murder.",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/rpSo8z9alultGVTqQ3dkLEyU8xx.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/w8lrENZZBMHTUpXNUlxt81Ks7G2.jpg"
     },
     {
       "id": "tt6712390",
@@ -280,31 +307,40 @@
       "poster": "https://image.tmdb.org/t/p/w500/zvkcHCJUPqv7R9ukaiDNkm75jy.jpg"
     },
     {
-      "id": "tt8879894",
+      "id": "tt2492296",
       "type": "series",
-      "name": "Shadowplay",
-      "description": "In 1946 Berlin, an American cop searches for his missing brother while helping a novice German policewoman fight the violent crimes engulfing the city.",
-      "releaseInfo": "2020",
+      "name": "Show Me a Hero",
+      "description": "Mayor Nick Wasicsko took office in 1987 during Yonkers' worst crisis when federal courts ordered public housing to be built in the white, middle class side of town, dividing the city in a bitter battle fueled by fear, racism, murder and politics.",
+      "releaseInfo": "2015",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/vKWqlJ61exCULoGanpKLtevURwN.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/dDxqWY5Qpcy6Smf7SGvGRlf7u6e.jpg"
     },
     {
-      "id": "tt0429087",
+      "id": "tt30460310",
       "type": "series",
-      "name": "Shantaram",
-      "description": "Escaped convict Lin Ford flees to the teeming streets of 1980s Bombay, looking to disappear. Working as a medic for the city's poor and neglected, Lin finds unexpected love, connection, and courage on the long road to redemption.",
-      "releaseInfo": "2022",
+      "name": "Spider-Noir",
+      "description": "Ben Reilly, an aging and down on his luck private investigator in 1930s New York, is forced to grapple with his past life as the city's one and only superhero.",
+      "releaseInfo": "2026",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/6FZCmmAdszkEFLAoibEuJPDhW40.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/oD8WSVqz84ZRfelkr7JPeJwR9Iv.jpg"
     },
     {
-      "id": "tt2788316",
+      "id": "tt6486762",
       "type": "series",
-      "name": "Shōgun",
-      "description": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him, when a mysterious European ship is found marooned in a nearby fishing village.",
-      "releaseInfo": "2024",
+      "name": "The Continental: From the World of John Wick",
+      "description": "The origin behind the iconic hotel-for-assassins through the eyes and actions of a young Winston Scott, as he's dragged into the Hell-scape of 1970's New York City to face a past he thought he'd left behind. Winston charts a deadly course through the hotel's mysterious underworld in a harrowing attempt to seize the hotel where he will eventually take his future throne.",
+      "releaseInfo": "2023",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/2urdwqEL9FRkGMKAkhfvWTALG00.jpg"
+    },
+    {
+      "id": "tt14417718",
+      "type": "series",
+      "name": "The Crowded Room",
+      "description": "In 1979 Manhattan, a young man is arrested for a shocking crime — and an unlikely investigator must solve the mystery behind it.",
+      "releaseInfo": "2023",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vRmopCFp0j1eJGbILLsYsYzxmL8.jpg"
     },
     {
       "id": "tt11771270",
@@ -314,6 +350,15 @@
       "releaseInfo": "2022",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/aAFAwxj0VzBRyX5biAHUJM73qYG.jpg"
+    },
+    {
+      "id": "tt4206804",
+      "type": "series",
+      "name": "The Frankenstein Chronicles",
+      "description": "Inspector John Marlott investigates a series of crimes in 19th century London, which may have been committed by a scientist intent on re-animating the dead.",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/gEkUGlWXruIb8q6DvQDbqxcfjgi.jpg"
     },
     {
       "id": "tt1778108",
@@ -332,15 +377,6 @@
       "releaseInfo": "2022",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/9fdYX5uc3HZEuYotms3XJ72AbCr.jpg"
-    },
-    {
-      "id": "tt23734948",
-      "type": "series",
-      "name": "The Pendragon Cycle: Rise of the Merlin",
-      "description": "Merlin, the immortal son of the bard Taliesin and Atlantean Princess Charis, is followed through his tragic upbringing, descent into madness, and shocking disappearance, leading to the legend that surrounds him. Set before King Arthur's birth, Merlin, assumed dead or a myth, reemerges in sub-Roman Britain to unite the fractured kingdoms under threat from Saxon invaders.",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/wXfTsO7pqAqo94f0AHaas9rjBNh.jpg"
     },
     {
       "id": "tt10048342",
@@ -379,15 +415,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/hUwvcDAZG0nbVQokqZh1oQt8Cpm.jpg"
     },
     {
-      "id": "tt10394778",
-      "type": "series",
-      "name": "Vagrant Queen",
-      "description": "Elida, an orphaned queen who refuses to accept her true title, prefers to scavenge and get into scrapes throughout the galaxy as the Republic government seeks to snuff out her royal bloodline. Elida's existence is turned upside down when her friend from way back, Isaac, claims that Elida's mother, Xevelyn, is still alive.",
-      "releaseInfo": "2020",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/s83DmhvDxeVPu4x4ZpLQ3KmGe0K.jpg"
-    },
-    {
       "id": "tt3186130",
       "type": "series",
       "name": "Vinyl",
@@ -395,6 +422,15 @@
       "releaseInfo": "2016",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/t8RbNsFIvqHxwAEvgn2WXmJK8TL.jpg"
+    },
+    {
+      "id": "tt16373746",
+      "type": "series",
+      "name": "Walker Independence",
+      "description": "Set in the late 1800s, this origin story follows Abby Walker, an affluent Bostonian whose husband is murdered before her eyes while on their journey out West, as she crosses paths with Hoyt Rawlins, a lovable rogue in search of purpose. Abby and Hoyt's journey takes them to Independence, Texas, a small town with a big future.",
+      "releaseInfo": "2022",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/n0sgBHsLs0dgC1uYXtxvbZ8eywP.jpg"
     },
     {
       "id": "tt4428124",
@@ -415,13 +451,22 @@
       "poster": "https://image.tmdb.org/t/p/w500/pk26xg01tf6UiVUO04Az428Ihip.jpg"
     },
     {
-      "id": "tt13924304",
+      "id": "tt23734948",
       "type": "series",
-      "name": "Sandokan",
-      "description": "Sandokan is a Malaysian pirate who, along with his friend Yanez and their crew, attacks the British forces from his island of Mompracem. During his adventures, he falls in love with Lady Marianna Guillonk, an English-Italian aristocrat.",
-      "releaseInfo": "2025",
+      "name": "The Pendragon Cycle: Rise of the Merlin",
+      "description": "Merlin, the immortal son of the bard Taliesin and Atlantean Princess Charis, is followed through his tragic upbringing, descent into madness, and shocking disappearance, leading to the legend that surrounds him. Set before King Arthur's birth, Merlin, assumed dead or a myth, reemerges in sub-Roman Britain to unite the fractured kingdoms under threat from Saxon invaders.",
+      "releaseInfo": "2026",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/knEfDIVlJpoYAFQYlbOr78uDIqq.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/wXfTsO7pqAqo94f0AHaas9rjBNh.jpg"
+    },
+    {
+      "id": "tt10394778",
+      "type": "series",
+      "name": "Vagrant Queen",
+      "description": "Elida, an orphaned queen who refuses to accept her true title, prefers to scavenge and get into scrapes throughout the galaxy as the Republic government seeks to snuff out her royal bloodline. Elida's existence is turned upside down when her friend from way back, Isaac, claims that Elida's mother, Xevelyn, is still alive.",
+      "releaseInfo": "2020",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/s83DmhvDxeVPu4x4ZpLQ3KmGe0K.jpg"
     }
   ]
 }
