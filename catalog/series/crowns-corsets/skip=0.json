@@ -64,15 +64,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/d65klq9CnesUlWn3RCKuiNj7qM9.jpg"
     },
     {
-      "id": "tt1956017",
-      "type": "series",
-      "name": "Parade's End",
-      "description": "The story of a love triangle between a conservative English aristocrat, his mean socialite wife and a young suffragette in the midst of World War I and a Europe on the brink of profound change.",
-      "releaseInfo": "2012",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/te0SB1kyYlzHZEXL3jpcU6oHELy.jpg"
-    },
-    {
       "id": "tt23061466",
       "type": "series",
       "name": "Blood, Sex & Royalty",
@@ -91,22 +82,22 @@
       "poster": "https://image.tmdb.org/t/p/w500/1M876KPjulVwppEpldhdc8V4o68.jpg"
     },
     {
-      "id": "tt21874900",
+      "id": "tt1956017",
       "type": "series",
-      "name": "A Thousand Blows",
-      "description": "Hezekiah and Alec, two friends from Jamaica, finds themselves thrust into the criminal underbelly of London's East End. Here they meet Mary Carr, Queen of an all-female criminal gang known as the Forty Elephants, and run afoul of Sugar Goodson, criminal kingpin and notorious boxer.",
-      "releaseInfo": "2025",
+      "name": "Parade's End",
+      "description": "The story of a love triangle between a conservative English aristocrat, his mean socialite wife and a young suffragette in the midst of World War I and a Europe on the brink of profound change.",
+      "releaseInfo": "2012",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/598wQ3wr0fxpGemkR7ZVFTuHPXg.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/te0SB1kyYlzHZEXL3jpcU6oHELy.jpg"
     },
     {
-      "id": "tt8451638",
+      "id": "tt0979432",
       "type": "series",
-      "name": "Beecham House",
-      "description": "On the cusp of the 19th century in Delhi, we follow the fortunes of the residents of the titular mansion. The story begins as handsome and soulful former English soldier John Beecham has acquired the house to start a new life for his family and a business as a trader.",
-      "releaseInfo": "2019",
+      "name": "Boardwalk Empire",
+      "description": "Atlantic City at the dawn of Prohibition is a place where the rules don't apply. And the man who runs things -- legally and otherwise -- is the town's treasurer, Enoch \"Nucky\" Thompson, who is equal parts politician and gangster.",
+      "releaseInfo": "2010",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/eK7NDOQCQn9spHF0nXq9q921Xy2.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/zyHLWVmqS8m7bxABJjcDFMYLdF8.jpg"
     },
     {
       "id": "tt32138518",
@@ -125,6 +116,15 @@
       "releaseInfo": "2007",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/3CgVhZLCs8Owf01a4YMcX9fqezI.jpg"
+    },
+    {
+      "id": "tt1346018",
+      "type": "series",
+      "name": "Desperate Romantics",
+      "description": "Six-part drama series set in and among the alleys, galleries and flesh-houses of 19th-century industrial London, following the Pre-Raphaelite Brotherhood, a vagabond group of English painters, poets and critics.",
+      "releaseInfo": "2009",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/yEHtpt6t2IVzDJYbpUcl0mLgcgI.jpg"
     },
     {
       "id": "tt0066652",
@@ -172,6 +172,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/cDjJBbJcOj7PsWAveLFdSa4J8zJ.jpg"
     },
     {
+      "id": "tt2577192",
+      "type": "series",
+      "name": "Howards End",
+      "description": "The social and class divisions in early 20th century England through the intersection of three families - the wealthy Wilcoxes, the gentle and idealistic Schlegels and the lower-middle class Basts.",
+      "releaseInfo": "2017",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/ixhPFHnwuYZT0D9UPcE9tyZ8uNU.jpg"
+    },
+    {
       "id": "tt11273352",
       "type": "series",
       "name": "Joy of Life",
@@ -217,6 +226,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/7od3Mob2qu5lL1l5RsdV6xuEquw.jpg"
     },
     {
+      "id": "tt2710394",
+      "type": "series",
+      "name": "Reign",
+      "description": "Mary, Queen of Scots, faces political and sexual intrigue in the treacherous world of the French court.",
+      "releaseInfo": "2013",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/epNfFs0gPyrpekecpzyX0XTkZgI.jpg"
+    },
+    {
       "id": "tt1837642",
       "type": "series",
       "name": "Revenge",
@@ -224,15 +242,6 @@
       "releaseInfo": "2011",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/qx7XytRgg1F03NN5BoK8jx3Cyft.jpg"
-    },
-    {
-      "id": "tt2183641",
-      "type": "series",
-      "name": "Ripper Street",
-      "description": "A drama set in the East End of London in 1889, during the aftermath of the \"Ripper\" murders. The action centres around the notorious H Division – the police precinct from hell – which is charged with keeping order in the chaotic streets of Whitechapel. Ripper Street explores the lives of characters trying to recover from the Ripper's legacy, from crimes that have not only irretrievably altered their lives, but the very fabric of their city. At the drama's heart our detectives try to bring a little light into the dark world they inhabit.",
-      "releaseInfo": "2012",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/6w8yKYsA7RkuyauW224kBZQebFt.jpg"
     },
     {
       "id": "tt7817930",
@@ -260,24 +269,6 @@
       "releaseInfo": "2021",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/4IrKDU6KgYMlgMwqtsRGBHQD2tO.jpg"
-    },
-    {
-      "id": "tt3390892",
-      "type": "series",
-      "name": "The Last Tycoon",
-      "description": "From F. Scott Fitzgerald's last work, The Last Tycoon follows Monroe Stahr, Hollywood's Golden Boy as he battles father figure and boss Pat Brady for the soul of their studio. In a world darkened by the Depression and the growing influence of Hitler's Germany, The Last Tycoon illuminates the passions, violence and towering ambition of 1930s Hollywood.",
-      "releaseInfo": "2017",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/6xFGbliDbSrJX1hUp9jKdQUY87A.jpg"
-    },
-    {
-      "id": "tt8697870",
-      "type": "series",
-      "name": "The Nevers",
-      "description": "In the last years of Victoria's reign, London is beset by the \"Touched\": people — mostly women — who suddenly manifest abnormal abilities, some charming, some very disturbing. Among them are Amalia True, a mysterious, quick-fisted widow, and Penance Adair, a brilliant young inventor. They are the champions of this new underclass, making a home for the Touched, while fighting the forces of… well, pretty much all the forces — to make room for those whom history as we know it has no place.",
-      "releaseInfo": "2021",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/v6Xmj8Fy7ZruVTz3y2Po7O0TQh4.jpg"
     },
     {
       "id": "tt32909196",
@@ -325,49 +316,31 @@
       "poster": "https://image.tmdb.org/t/p/w500/qrpIpzbwoAZJTegfKSTlmz15jbf.jpg"
     },
     {
-      "id": "tt0979432",
+      "id": "tt21874900",
       "type": "series",
-      "name": "Boardwalk Empire",
-      "description": "Atlantic City at the dawn of Prohibition is a place where the rules don't apply. And the man who runs things -- legally and otherwise -- is the town's treasurer, Enoch \"Nucky\" Thompson, who is equal parts politician and gangster.",
-      "releaseInfo": "2010",
+      "name": "A Thousand Blows",
+      "description": "Hezekiah and Alec, two friends from Jamaica, finds themselves thrust into the criminal underbelly of London's East End. Here they meet Mary Carr, Queen of an all-female criminal gang known as the Forty Elephants, and run afoul of Sugar Goodson, criminal kingpin and notorious boxer.",
+      "releaseInfo": "2025",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/zyHLWVmqS8m7bxABJjcDFMYLdF8.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/598wQ3wr0fxpGemkR7ZVFTuHPXg.jpg"
     },
     {
-      "id": "tt1346018",
+      "id": "tt8451638",
       "type": "series",
-      "name": "Desperate Romantics",
-      "description": "Six-part drama series set in and among the alleys, galleries and flesh-houses of 19th-century industrial London, following the Pre-Raphaelite Brotherhood, a vagabond group of English painters, poets and critics.",
-      "releaseInfo": "2009",
+      "name": "Beecham House",
+      "description": "On the cusp of the 19th century in Delhi, we follow the fortunes of the residents of the titular mansion. The story begins as handsome and soulful former English soldier John Beecham has acquired the house to start a new life for his family and a business as a trader.",
+      "releaseInfo": "2019",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/yEHtpt6t2IVzDJYbpUcl0mLgcgI.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/eK7NDOQCQn9spHF0nXq9q921Xy2.jpg"
     },
     {
-      "id": "tt2577192",
+      "id": "tt2183641",
       "type": "series",
-      "name": "Howards End",
-      "description": "The social and class divisions in early 20th century England through the intersection of three families - the wealthy Wilcoxes, the gentle and idealistic Schlegels and the lower-middle class Basts.",
-      "releaseInfo": "2017",
+      "name": "Ripper Street",
+      "description": "A drama set in the East End of London in 1889, during the aftermath of the \"Ripper\" murders. The action centres around the notorious H Division – the police precinct from hell – which is charged with keeping order in the chaotic streets of Whitechapel. Ripper Street explores the lives of characters trying to recover from the Ripper's legacy, from crimes that have not only irretrievably altered their lives, but the very fabric of their city. At the drama's heart our detectives try to bring a little light into the dark world they inhabit.",
+      "releaseInfo": "2012",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ixhPFHnwuYZT0D9UPcE9tyZ8uNU.jpg"
-    },
-    {
-      "id": "tt2710394",
-      "type": "series",
-      "name": "Reign",
-      "description": "Mary, Queen of Scots, faces political and sexual intrigue in the treacherous world of the French court.",
-      "releaseInfo": "2013",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/epNfFs0gPyrpekecpzyX0XTkZgI.jpg"
-    },
-    {
-      "id": "tt5239494",
-      "type": "series",
-      "name": "The Collection",
-      "description": "A gripping family drama and entrepreneurial fable, set in a post-war Paris fashion house. It exposes the grit behind the glamour of a rising business, spearheaded by two clashing brothers.",
-      "releaseInfo": "2016",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/1mcVVIOzfdQ1gmAmr9q8GfL9o3h.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/6w8yKYsA7RkuyauW224kBZQebFt.jpg"
     },
     {
       "id": "tt10893694",
@@ -379,6 +352,33 @@
       "poster": "https://image.tmdb.org/t/p/w500/qN6HCKR3ZRqbpGBWFctVlSTKR2k.jpg"
     },
     {
+      "id": "tt3390892",
+      "type": "series",
+      "name": "The Last Tycoon",
+      "description": "From F. Scott Fitzgerald's last work, The Last Tycoon follows Monroe Stahr, Hollywood's Golden Boy as he battles father figure and boss Pat Brady for the soul of their studio. In a world darkened by the Depression and the growing influence of Hitler's Germany, The Last Tycoon illuminates the passions, violence and towering ambition of 1930s Hollywood.",
+      "releaseInfo": "2017",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/6xFGbliDbSrJX1hUp9jKdQUY87A.jpg"
+    },
+    {
+      "id": "tt4928166",
+      "type": "series",
+      "name": "The Living and the Dead",
+      "description": "Somerset 1894. When a pioneering Victorian psychologist brings his  vivacious young wife to live on his family's estate, he is confronted by  one disturbing case after another. Are these strange events linked  merely by coincidence, or is there something more sinister - more  supernatural - going on at Shepzoy?",
+      "releaseInfo": "2016",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/yIN4Se4XeP2JQ5dATrDlWv6TXlt.jpg"
+    },
+    {
+      "id": "tt8697870",
+      "type": "series",
+      "name": "The Nevers",
+      "description": "In the last years of Victoria's reign, London is beset by the \"Touched\": people — mostly women — who suddenly manifest abnormal abilities, some charming, some very disturbing. Among them are Amalia True, a mysterious, quick-fisted widow, and Penance Adair, a brilliant young inventor. They are the champions of this new underclass, making a home for the Touched, while fighting the forces of… well, pretty much all the forces — to make room for those whom history as we know it has no place.",
+      "releaseInfo": "2021",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/v6Xmj8Fy7ZruVTz3y2Po7O0TQh4.jpg"
+    },
+    {
       "id": "tt14220870",
       "type": "series",
       "name": "A Very British Scandal",
@@ -386,24 +386,6 @@
       "releaseInfo": "2021",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/rCa2Cdb3JNx2jka2LQJeaSTCIeH.jpg"
-    },
-    {
-      "id": "tt1034007",
-      "type": "series",
-      "name": "Alias Grace",
-      "description": "Based on the true story of Grace Marks, a housemaid and immigrant from Ireland who was imprisoned in 1843, perhaps wrongly, for the murder of her employer Thomas Kinnear. Grace claims to have no memory of the murder yet the facts are irrefutable. A decade after, Dr. Simon Jordan tries to help Grace recall her past.",
-      "releaseInfo": "2017",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/m6ChYjCPMpzAPzR7jm0omLbu9hS.jpg"
-    },
-    {
-      "id": "tt0318997",
-      "type": "series",
-      "name": "Angels in America",
-      "description": "God has abandoned Heaven. It's 1985: the Reagans are in the White House and Death swings the scythe of AIDS. In Manhattan, Prior Walter tells Louis, his lover of four years, he's ill; Louis leaves but as disease and loneliness ravage Prior, guilt invades Louis. Joe Pitt, a Mormon Republican attorney, is pushed by right-wing fixer Roy Cohn toward a job at the Justice Department. Pitt and Cohn are closeted: Pitt, out of shame and religious turmoil; Cohn, to preserve his power and access. Pitt's wife Harper is strung out on Valium, aching to escape a sexless marriage. An angel invites Prior to be a prophet in death.",
-      "releaseInfo": "2003",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/rrV0kCmzcP8oB00gemSZDns90rb.jpg"
     },
     {
       "id": "tt9642982",
@@ -424,15 +406,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/mZcSwrDdw6cdOVgXm496DgwrQcQ.jpg"
     },
     {
-      "id": "tt10399902",
-      "type": "series",
-      "name": "Boy Swallows Universe",
-      "description": "A young boy growing up in the suburbs of 1980s Brisbane faces the harsh realities of life — and the looming dangers that threaten his family.",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/nb0ek7qonE0YkyaB4dsAw5J9NoH.jpg"
-    },
-    {
       "id": "tt0083390",
       "type": "series",
       "name": "Brideshead Revisited",
@@ -445,10 +418,19 @@
       "id": "tt1606375",
       "type": "series",
       "name": "Downton Abbey",
-      "description": "A chronicle of the lives of the aristocratic Crawley family and their servants in the post-Edwardian era—with great events in history having an effect on their lives and on the British social hierarchy.\n\n",
+      "description": "A chronicle of the lives of the aristocratic Crawley family and their servants in the post-Edwardian era—with great events in history having an effect on their lives and on the British social hierarchy.",
       "releaseInfo": "2010",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/cf9vkwFmwvdzBlcpAYEVQfsKoTp.jpg"
+    },
+    {
+      "id": "tt9139220",
+      "type": "series",
+      "name": "Dracula",
+      "description": "Transylvania, 1897. The blood-drinking Count Dracula is drawing his plans against Victorian London. And be warned: the dead travel fast.",
+      "releaseInfo": "2020",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5SqUNnExnN7Cr8rzyTXJTWmEMHn.jpg"
     },
     {
       "id": "tt21097264",
@@ -550,6 +532,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/xbR0TEI8t1C55lGiHNzbVeriz36.jpg"
     },
     {
+      "id": "tt21906238",
+      "type": "series",
+      "name": "Rivals",
+      "description": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg"
+    },
+    {
       "id": "tt27390563",
       "type": "series",
       "name": "Shardlake",
@@ -559,22 +550,22 @@
       "poster": "https://image.tmdb.org/t/p/w500/2sGolleKPiX4gCAuFWR2Yp7KZ1L.jpg"
     },
     {
-      "id": "tt2788316",
+      "id": "tt3464896",
       "type": "series",
-      "name": "Shōgun",
-      "description": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him, when a mysterious European ship is found marooned in a nearby fishing village.",
-      "releaseInfo": "2024",
+      "name": "Small Axe",
+      "description": "An anthology series of five stories looking at the lives of a group of friends and their families in London’s West Indian community from the late 1960s to the early 80s.",
+      "releaseInfo": "2020",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/qAafv0Ao1y8C2dLux9BBg6nVuc1.jpg"
     },
     {
-      "id": "tt14417718",
+      "id": "tt30460310",
       "type": "series",
-      "name": "The Crowded Room",
-      "description": "In 1979 Manhattan, a young man is arrested for a shocking crime — and an unlikely investigator must solve the mystery behind it.",
-      "releaseInfo": "2023",
+      "name": "Spider-Noir",
+      "description": "Ben Reilly, an aging and down on his luck private investigator in 1930s New York, is forced to grapple with his past life as the city's one and only superhero.",
+      "releaseInfo": "2026",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/vRmopCFp0j1eJGbILLsYsYzxmL8.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/oD8WSVqz84ZRfelkr7JPeJwR9Iv.jpg"
     },
     {
       "id": "tt4206804",
@@ -584,15 +575,6 @@
       "releaseInfo": "2015",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/gEkUGlWXruIb8q6DvQDbqxcfjgi.jpg"
-    },
-    {
-      "id": "tt4592410",
-      "type": "series",
-      "name": "The Get Down",
-      "description": "In 1977 New York City, the talented and soulful youth of the South Bronx chase dreams and breakneck beats to transform music history.",
-      "releaseInfo": "2016",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/zeEeNDklukfG1Y6jKgfCm0cgI97.jpg"
     },
     {
       "id": "tt1453159",
@@ -613,15 +595,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/4lojcsfBAH10W64k6JnerDeLd5A.jpg"
     },
     {
-      "id": "tt0758790",
-      "type": "series",
-      "name": "The Tudors",
-      "description": "The Tudors is a history-based drama series following the young, vibrant King Henry VIII, a competitive and lustful monarch who navigates the intrigues of the English court and the human heart with equal vigor and justifiable suspicion.",
-      "releaseInfo": "2007",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/7pdeNK1CUqj1yuG9VMDeynnq9xK.jpg"
-    },
-    {
       "id": "tt10569934",
       "type": "series",
       "name": "Those About to Die",
@@ -629,15 +602,6 @@
       "releaseInfo": "2024",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/gvz0m4MJ8sAj6yMcQdwN07bNjRY.jpg"
-    },
-    {
-      "id": "tt5664952",
-      "type": "series",
-      "name": "Trust",
-      "description": "The trials and triumphs of one of the wealthiest and unhappiest families of the United States, the Gettys. Originally planned to be told over multiple seasons and spanning the twentieth century, the series begins in 1973 with the kidnapping of John Paul Getty III, an heir to the Getty oil fortune, by the Italian mafia in Rome.",
-      "releaseInfo": "2018",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/5refQIjaOyBPuQqmrBp0C9TXPS6.jpg"
     },
     {
       "id": "tt42576855",
@@ -656,24 +620,6 @@
       "releaseInfo": "2019",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/kbZFfquhFg2EOUnKbZedWCs1kWO.jpg"
-    },
-    {
-      "id": "tt4338336",
-      "type": "series",
-      "name": "X Company",
-      "description": "An emotionally-driven character drama, set in the thrilling and dangerous world of WWII espionage and covert operations. It follows the stories of five highly skilled young recruits - Canadian, American and British - torn from their ordinary lives to train as agents in an ultra-secret facility on the shores of Lake Ontario. These agents parachute behind enemy lines, where they're fair game for torture and execution. From elegant hotels to hellholes in the field, it's one risky operation after another, masterminded by the brains of Camp X.",
-      "releaseInfo": "2015",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/1O3REMtCAdrSaPrDxPM3W2fNcEJ.jpg"
-    },
-    {
-      "id": "tt4878612",
-      "type": "series",
-      "name": "Z: The Beginning of Everything",
-      "description": "A biography series based on the life of Zelda Sayre Fitzgerald, the brilliant, beautiful and talented Southern Belle who becomes the original flapper and icon of the wild, flamboyant Jazz Age in the 20s. Z starts before Zelda Fitzgerald meets the unpublished writer F. Scott Fitzgerald and moves through their passionate, turbulent love affair and their marriage-made in heaven, lived out in hell as the celebrity couple of their time.",
-      "releaseInfo": "2015",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/dJxnK0conCaxk3HU4YPb3aQs9UZ.jpg"
     },
     {
       "id": "tt5133742",
@@ -703,13 +649,13 @@
       "poster": "https://image.tmdb.org/t/p/w500/hQSdrXBYTbLGHYDIseHkBOPXTgL.jpg"
     },
     {
-      "id": "tt4928166",
+      "id": "tt5239494",
       "type": "series",
-      "name": "The Living and the Dead",
-      "description": "Somerset 1894. When a pioneering Victorian psychologist brings his  vivacious young wife to live on his family's estate, he is confronted by  one disturbing case after another. Are these strange events linked  merely by coincidence, or is there something more sinister - more  supernatural - going on at Shepzoy?",
+      "name": "The Collection",
+      "description": "A gripping family drama and entrepreneurial fable, set in a post-war Paris fashion house. It exposes the grit behind the glamour of a rising business, spearheaded by two clashing brothers.",
       "releaseInfo": "2016",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/yIN4Se4XeP2JQ5dATrDlWv6TXlt.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/1mcVVIOzfdQ1gmAmr9q8GfL9o3h.jpg"
     },
     {
       "id": "tt8417308",
@@ -721,15 +667,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/eRa9wsrvRiutt1xocfX2Wzf47sN.jpg"
     },
     {
-      "id": "tt2306299",
-      "type": "series",
-      "name": "Vikings",
-      "description": "The adventures of Ragnar Lothbrok, the greatest hero of his age. The series tells the sagas of Ragnar's band of Viking brothers and his family, as he rises to become King of the Viking tribes. As well as being a fearless warrior, Ragnar embodies the Norse traditions of devotion to the gods. Legend has it that he was a direct descendant of Odin, the god of war and warriors.",
-      "releaseInfo": "2013",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/bQLrHIRNEkE3PdIWQrZHynQZazu.jpg"
-    },
-    {
       "id": "tt15565872",
       "type": "series",
       "name": "A Spy Among Friends",
@@ -739,13 +676,13 @@
       "poster": "https://image.tmdb.org/t/p/w500/jWB27W5tuNiRBJbVIbxI68q0buP.jpg"
     },
     {
-      "id": "tt6938856",
+      "id": "tt1034007",
       "type": "series",
-      "name": "A Very English Scandal",
-      "description": "It's the late 1960s, homosexuality has only just been legalised and Jeremy Thorpe, the leader of the Liberal party, has a secret he's desperate to hide.",
-      "releaseInfo": "2018",
+      "name": "Alias Grace",
+      "description": "Based on the true story of Grace Marks, a housemaid and immigrant from Ireland who was imprisoned in 1843, perhaps wrongly, for the murder of her employer Thomas Kinnear. Grace claims to have no memory of the murder yet the facts are irrefutable. A decade after, Dr. Simon Jordan tries to help Grace recall her past.",
+      "releaseInfo": "2017",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/xQU99bLRjTegRSGScLDVqpcx5QV.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/m6ChYjCPMpzAPzR7jm0omLbu9hS.jpg"
     },
     {
       "id": "tt2177268",
@@ -757,40 +694,13 @@
       "poster": "https://image.tmdb.org/t/p/w500/7OFxU0bBO0HDL4klXmM1ahJPbv8.jpg"
     },
     {
-      "id": "tt32252772",
+      "id": "tt11834592",
       "type": "series",
-      "name": "Dexter: Original Sin",
-      "description": "In 1991 Miami, Dexter Morgan transitions from student to avenging serial killer. When his bloodthirsty urges can't be ignored any longer, Dexter must learn to channel his inner darkness. With the guidance of his father, Harry, he adopts a Code designed to help him find and kill people who deserve to be eliminated from society without getting on law enforcements' radar. This is a particular challenge for young Dexter as he begins a forensics internship at the Miami Metro Police Department.",
-      "releaseInfo": "2024",
+      "name": "Gaslit",
+      "description": "A modern take on the 1970s political Watergate scandal centering on untold stories and forgotten characters of the time.",
+      "releaseInfo": "2022",
       "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/jmbtI8hhNkw5Hpksr34x3gCCmjS.jpg"
-    },
-    {
-      "id": "tt9139220",
-      "type": "series",
-      "name": "Dracula",
-      "description": "Transylvania, 1897. The blood-drinking Count Dracula is drawing his plans against Victorian London. And be warned: the dead travel fast.",
-      "releaseInfo": "2020",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/5SqUNnExnN7Cr8rzyTXJTWmEMHn.jpg"
-    },
-    {
-      "id": "tt8080122",
-      "type": "series",
-      "name": "Godfather of Harlem",
-      "description": "Loosely based on infamous crime boss Bumpy Johnson, who in the early 1960s returned from ten years in prison to find the neighborhood he once ruled in shambles. With the streets controlled by the Italian mob, Bumpy attempts to regain his piece of Harlem.",
-      "releaseInfo": "2019",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/avhyzJycLNi3nXov2lREhDkP3ik.jpg"
-    },
-    {
-      "id": "tt4687892",
-      "type": "series",
-      "name": "Good Girls Revolt",
-      "description": "A look at the personal and professional lives of employees at an American news magazine in the late 1960s.",
-      "releaseInfo": "2015",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/nNsEg2qlCZcmonqAdhxJEq9DSka.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/6B1EgOGOR5VPR1UK4ERlot1H5yM.jpg"
     },
     {
       "id": "tt1699748",
@@ -802,33 +712,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/ckC9pL9yeYpOoK5aJ7GbYYWheK7.jpg"
     },
     {
-      "id": "tt7456722",
-      "type": "series",
-      "name": "Hunters",
-      "description": "A diverse band of Nazi Hunters living in 1977 New York City discover that hundreds of high ranking Nazi officials are living among us and conspiring to create a Fourth Reich in the U.S. The eclectic team of Hunters set out on a bloody quest to bring the Nazis to justice and thwart their new genocidal plans.",
-      "releaseInfo": "2020",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/mjsz10d1abJXZwT9b8CTgniRJh9.jpg"
-    },
-    {
-      "id": "tt14022668",
-      "type": "series",
-      "name": "Lady in the Lake",
-      "description": "When the disappearance of a young girl grips the city of Baltimore on Thanksgiving 1966, the lives of two women, Maddie Schwartz and Cleo Sherwood, converge on a fatal collision course.",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/ydA20m966HriSYiSfgnXxhQx995.jpg"
-    },
-    {
-      "id": "tt1832045",
-      "type": "series",
-      "name": "Magic City",
-      "description": "Set in 1959 Miami, Florida shortly after the Cuban Revolution, Magic City tells the story of Ike Evans, the owner of Miami's most glamorous hotel, the Miramar Playa. Evans is forced to make an ill-fated deal with Miami mob boss Ben Diamond to ensure the success of his glitzy establishment.",
-      "releaseInfo": "2012",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/g06xRDpwPmhFuhqx0srjM8oqwn3.jpg"
-    },
-    {
       "id": "tt1492030",
       "type": "series",
       "name": "Mildred Pierce",
@@ -838,6 +721,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/eZ7TUocetldADAXZfnMSEVl7SbJ.jpg"
     },
     {
+      "id": "tt30796986",
+      "type": "series",
+      "name": "NCIS: Origins",
+      "description": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp Pendleton office, where he forges his place on a gritty, ragtag team led by NCIS legend Mike Franks.",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg"
+    },
+    {
       "id": "tt7562112",
       "type": "series",
       "name": "POSE",
@@ -845,15 +737,6 @@
       "releaseInfo": "2018",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/5f23i30nFJz0nrd3DGheOCqXa2P.jpg"
-    },
-    {
-      "id": "tt21906238",
-      "type": "series",
-      "name": "Rivals",
-      "description": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
-      "releaseInfo": "2024",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg"
     },
     {
       "id": "tt14786934",
@@ -883,15 +766,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/6FZCmmAdszkEFLAoibEuJPDhW40.jpg"
     },
     {
-      "id": "tt30460310",
-      "type": "series",
-      "name": "Spider-Noir",
-      "description": "Ben Reilly, an aging and down on his luck private investigator in 1930s New York, is forced to grapple with his past life as the city's one and only superhero.",
-      "releaseInfo": "2026",
-      "posterShape": "poster",
-      "poster": "https://image.tmdb.org/t/p/w500/oD8WSVqz84ZRfelkr7JPeJwR9Iv.jpg"
-    },
-    {
       "id": "tt2149175",
       "type": "series",
       "name": "The Americans",
@@ -899,6 +773,132 @@
       "releaseInfo": "2013",
       "posterShape": "poster",
       "poster": "https://image.tmdb.org/t/p/w500/w1UBlxEXhbKe8sp0fxFZh7MqTce.jpg"
+    },
+    {
+      "id": "tt7978912",
+      "type": "series",
+      "name": "The Bletchley Circle: San Francisco",
+      "description": "During the thrilling social change of the mid-1950s, four remarkable women who previously served secretly during WWII as code-breakers, turn their skills to solving murders overlooked by police. In the process they are plunged into fascinating corners of the city, forge powerful relationships, and rediscover their own powers and potential.",
+      "releaseInfo": "2018",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dR1nFwmYn5nZGzOQ7DIUQbhMaRW.jpg"
+    },
+    {
+      "id": "tt14417718",
+      "type": "series",
+      "name": "The Crowded Room",
+      "description": "In 1979 Manhattan, a young man is arrested for a shocking crime — and an unlikely investigator must solve the mystery behind it.",
+      "releaseInfo": "2023",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/vRmopCFp0j1eJGbILLsYsYzxmL8.jpg"
+    },
+    {
+      "id": "tt14063678",
+      "type": "series",
+      "name": "The Gold",
+      "description": "On 26 November 1983, six armed men break into the Brink's-Mat security depot, stumbling across gold bullion worth £26m.",
+      "releaseInfo": "2023",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/9JY9Gza4HQhXjIPXg9uSy8FeiSM.jpg"
+    },
+    {
+      "id": "tt1778108",
+      "type": "series",
+      "name": "The Hour",
+      "description": "A behind-the-scenes drama and espionage thriller in Cold War-era England that centers on a journalist, a producer, and an anchorman for an investigative news programme.",
+      "releaseInfo": "2011",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/72JWVRK6VvqNx1gYumVxhtoXc03.jpg"
+    },
+    {
+      "id": "tt7949606",
+      "type": "series",
+      "name": "The Last Czars",
+      "description": "When social upheaval sweeps Russia in the early 20th century, Czar Nicholas II resists change, sparking a revolution and ending a dynasty.",
+      "releaseInfo": "2019",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/quGmzISvzZeAd3ijCLbVMIfEHni.jpg"
+    },
+    {
+      "id": "tt11649104",
+      "type": "series",
+      "name": "The Pembrokeshire Murders",
+      "description": "Detective superintendent reopens two unsolved murder cases from the 1980s. Forensic methods link the crimes to a string of burglaries. Steve's team has to find more evidence before the perpetrator is released from prison.",
+      "releaseInfo": "2021",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/biaVLydNo4NQx90j7IAFlOiePub.jpg"
+    },
+    {
+      "id": "tt10048342",
+      "type": "series",
+      "name": "The Queen's Gambit",
+      "description": "In a 1950s orphanage, a young girl reveals an astonishing talent for chess and begins an unlikely journey to stardom while grappling with addiction.",
+      "releaseInfo": "2020",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/zU0htwkhNvBQdVSIKB9s6hgVeFK.jpg"
+    },
+    {
+      "id": "tt0758790",
+      "type": "series",
+      "name": "The Tudors",
+      "description": "The Tudors is a history-based drama series following the young, vibrant King Henry VIII, a competitive and lustful monarch who navigates the intrigues of the English court and the human heart with equal vigor and justifiable suspicion.",
+      "releaseInfo": "2007",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/7pdeNK1CUqj1yuG9VMDeynnq9xK.jpg"
+    },
+    {
+      "id": "tt7371896",
+      "type": "series",
+      "name": "Traitors",
+      "description": "1945 London. Feef is seduced by a rogue American spy into spying on her own country. Her task? To uncover a Russian agent in the heart of the British Government.",
+      "releaseInfo": "2019",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/3OI66SF1M0bsnP6kWh8uqJORpcT.jpg"
+    },
+    {
+      "id": "tt5664952",
+      "type": "series",
+      "name": "Trust",
+      "description": "The trials and triumphs of one of the wealthiest and unhappiest families of the United States, the Gettys. Originally planned to be told over multiple seasons and spanning the twentieth century, the series begins in 1973 with the kidnapping of John Paul Getty III, an heir to the Getty oil fortune, by the Italian mafia in Rome.",
+      "releaseInfo": "2018",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/5refQIjaOyBPuQqmrBp0C9TXPS6.jpg"
+    },
+    {
+      "id": "tt16373746",
+      "type": "series",
+      "name": "Walker Independence",
+      "description": "Set in the late 1800s, this origin story follows Abby Walker, an affluent Bostonian whose husband is murdered before her eyes while on their journey out West, as she crosses paths with Hoyt Rawlins, a lovable rogue in search of purpose. Abby and Hoyt's journey takes them to Independence, Texas, a small town with a big future.",
+      "releaseInfo": "2022",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/n0sgBHsLs0dgC1uYXtxvbZ8eywP.jpg"
+    },
+    {
+      "id": "tt4338336",
+      "type": "series",
+      "name": "X Company",
+      "description": "An emotionally-driven character drama, set in the thrilling and dangerous world of WWII espionage and covert operations. It follows the stories of five highly skilled young recruits - Canadian, American and British - torn from their ordinary lives to train as agents in an ultra-secret facility on the shores of Lake Ontario. These agents parachute behind enemy lines, where they're fair game for torture and execution. From elegant hotels to hellholes in the field, it's one risky operation after another, masterminded by the brains of Camp X.",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/1O3REMtCAdrSaPrDxPM3W2fNcEJ.jpg"
+    },
+    {
+      "id": "tt4878612",
+      "type": "series",
+      "name": "Z: The Beginning of Everything",
+      "description": "A biography series based on the life of Zelda Sayre Fitzgerald, the brilliant, beautiful and talented Southern Belle who becomes the original flapper and icon of the wild, flamboyant Jazz Age in the 20s. Z starts before Zelda Fitzgerald meets the unpublished writer F. Scott Fitzgerald and moves through their passionate, turbulent love affair and their marriage-made in heaven, lived out in hell as the celebrity couple of their time.",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/dJxnK0conCaxk3HU4YPb3aQs9UZ.jpg"
+    },
+    {
+      "id": "tt2306299",
+      "type": "series",
+      "name": "Vikings",
+      "description": "The adventures of Ragnar Lothbrok, the greatest hero of his age. The series tells the sagas of Ragnar's band of Viking brothers and his family, as he rises to become King of the Viking tribes. As well as being a fearless warrior, Ragnar embodies the Norse traditions of devotion to the gods. Legend has it that he was a direct descendant of Odin, the god of war and warriors.",
+      "releaseInfo": "2013",
+      "posterShape": "poster",
+      "poster": "https://image.tmdb.org/t/p/w500/bQLrHIRNEkE3PdIWQrZHynQZazu.jpg"
     }
   ]
 }
